@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Weekly Dependabot version updates for Bun dependencies and GitHub Actions,
+  grouped into a single minor/patch pull request. Expo SDK-pinned packages
+  are excluded: they move together through an SDK upgrade.
+
+### Changed
+
+- CI workflow now runs with read-only `contents` permission and cancels
+  superseded runs on the same ref.
+
 ## [0.2.1] - 2026-10-21
 
 ### Changed

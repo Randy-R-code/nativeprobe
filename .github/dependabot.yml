@@ -1,0 +1,44 @@
+version: 2
+updates:
+  - package-ecosystem: bun
+    directory: /
+    schedule:
+      interval: weekly
+      day: saturday
+      time: '06:00'
+      timezone: Europe/Paris
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Pinned to the Expo SDK: they must move together through an SDK
+      # upgrade (`bunx expo install --fix`), never one by one.
+      - dependency-name: expo
+      - dependency-name: 'expo-*'
+      - dependency-name: '@expo/vector-icons'
+      - dependency-name: babel-preset-expo
+      - dependency-name: jest-expo
+      - dependency-name: react
+      - dependency-name: react-test-renderer
+      - dependency-name: react-native
+      - dependency-name: react-native-gesture-handler
+      - dependency-name: react-native-safe-area-context
+      - dependency-name: react-native-screens
+      - dependency-name: jest
+      - dependency-name: '@types/jest'
+      - dependency-name: '@types/react'
+      - dependency-name: typescript
+      # Major bumps break the toolchain (NativeWind 4 needs Tailwind 3,
+      # eslint-config-expo targets ESLint 9); revisit deliberately.
+      - dependency-name: tailwindcss
+        update-types: ['version-update:semver-major']
+      - dependency-name: eslint
+        update-types: ['version-update:semver-major']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: saturday
+      time: '06:00'
+      timezone: Europe/Paris
