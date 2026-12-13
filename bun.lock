@@ -25,25 +25,25 @@
         "expo-sensors": "~57.0.3",
         "expo-splash-screen": "~57.0.9",
         "expo-status-bar": "~57.0.1",
-        "nativewind": "^4.2.6",
+        "nativewind": "^4.2.7",
         "react": "19.2.3",
         "react-native": "0.86.3",
         "react-native-gesture-handler": "~2.32.0",
         "react-native-safe-area-context": "~5.7.0",
         "react-native-screens": "~4.26.0",
-        "tailwind-merge": "^3.6.0",
+        "tailwind-merge": "^3.7.3",
       },
       "devDependencies": {
-        "@testing-library/react-native": "^14.0.1",
+        "@testing-library/react-native": "^14.1.1",
         "@types/jest": "~29.5.14",
         "@types/react": "~19.2.2",
         "babel-preset-expo": "^57.0.11",
         "eslint": "^9",
         "eslint-config-expo": "^57.0.2",
-        "eslint-config-prettier": "^10.1.8",
+        "eslint-config-prettier": "^10.2.0",
         "jest": "~29.7.0",
         "jest-expo": "~57.0.5",
-        "prettier": "^3.9.6",
+        "prettier": "^3.10.2",
         "prettier-plugin-tailwindcss": "^0.8.1",
         "react-test-renderer": "19.2.3",
         "tailwindcss": "^3",
@@ -2700,7 +2700,7 @@
     ],
 
     "@testing-library/react-native": [
-      "@testing-library/react-native@14.0.1",
+      "@testing-library/react-native@14.1.1",
       "",
       {
         "dependencies": {
@@ -2717,7 +2717,7 @@
         },
         "optionalPeers": ["jest"],
       },
-      "sha512-2r2e2y8SkUNRWKRXlUGqDYunB+AkbdXUPn49Bs5rpv9oxRb0K3USBVugbPbAKJjfj4w5Ba91NJ8LcQCZyopUZA==",
+      "sha512-93qSPzqiZhSttjmLNYo8kl/2eSNGvue+/l9ovox981DzdvRbu9FhnikZb2mcwHFlzGaD2VDjTgpjsLWcZAYS+A==",
     ],
 
     "@tootallnate/once": [
@@ -4702,13 +4702,10 @@
     ],
 
     "eslint-config-prettier": [
-      "eslint-config-prettier@10.1.8",
+      "eslint-config-prettier@10.2.0",
       "",
-      {
-        "peerDependencies": { "eslint": ">=7.0.0" },
-        "bin": { "eslint-config-prettier": "bin/cli.js" },
-      },
-      "sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==",
+      { "peerDependencies": { "eslint": ">=7.0.0" }, "bin": "bin/cli.js" },
+      "sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==",
     ],
 
     "eslint-import-resolver-node": [
@@ -7560,17 +7557,17 @@
     ],
 
     "nativewind": [
-      "nativewind@4.2.6",
+      "nativewind@4.2.7",
       "",
       {
         "dependencies": {
           "comment-json": "^4.2.5",
           "debug": "^4.3.7",
-          "react-native-css-interop": "0.2.6",
+          "react-native-css-interop": "0.2.7",
         },
         "peerDependencies": { "tailwindcss": ">3.3.0" },
       },
-      "sha512-kLPRH3Yh/hhIFufXzUZDe39fuK471GwaPBCqYNgcRygILr+obV+wFfDmG+zaJnniVUFFQzYOTCEldem6XktZ+A==",
+      "sha512-h/tdccn3FCotFxZtpBSGCQOK9DcfMrD2YdVnw2PiDhTzE6VGdAw+aDMruaxCXjJq5W/lfCZuBSdhS0enl8BN+w==",
     ],
 
     "natural-compare": [
@@ -8085,10 +8082,10 @@
     ],
 
     "prettier": [
-      "prettier@3.9.6",
+      "prettier@3.10.2",
       "",
       { "bin": { "prettier": "bin/prettier.cjs" } },
-      "sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==",
+      "sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==",
     ],
 
     "prettier-plugin-tailwindcss": [
@@ -8346,7 +8343,7 @@
     ],
 
     "react-native-css-interop": [
-      "react-native-css-interop@0.2.6",
+      "react-native-css-interop@0.2.7",
       "",
       {
         "dependencies": {
@@ -8364,7 +8361,7 @@
           "tailwindcss": "~3",
         },
       },
-      "sha512-uXad6EWqufupnRjrba2De30tiAx26kLEcwSV3eSLVBwpfYeOnrpDc9k6kHk6SBNbmHHlE5sc9vsfKdVRS9msYg==",
+      "sha512-8ztp+gkiUE6tJGLFsnLGGAG1cxxkMDxwtoDx2oe18GMl6QRC1lmZ0b2QcE+Ha0fAdG3VmTJggjDitj8FLeIKTA==",
     ],
 
     "react-native-drawer-layout": [
@@ -9353,10 +9350,10 @@
     ],
 
     "tailwind-merge": [
-      "tailwind-merge@3.6.0",
+      "tailwind-merge@3.7.3",
       "",
       {},
-      "sha512-uxL7qAVQriqRQPAyK3pj66VqskWqoZ37PW94jwOTwNfq/z9oyu1V+eqrZqtR2+fCiXdYOZe/Modt8GtvqNzu+w==",
+      "sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==",
     ],
 
     "tailwindcss": [

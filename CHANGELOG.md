@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - CI workflow now runs with read-only `contents` permission and cancels
   superseded runs on the same ref.
+- Dependencies bumped within their ranges: `nativewind` 4.2.7,
+  `tailwind-merge` 3.7.3, `@testing-library/react-native` 14.1.1,
+  `eslint-config-prettier` 10.2.0, `prettier` 3.10.2 and the CI
+  `actions/checkout` action (v5 to v7).
 
 ## [0.2.1] - 2026-10-21
 
