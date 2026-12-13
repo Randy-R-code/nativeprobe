@@ -17,6 +17,7 @@ updates:
       - dependency-name: expo
       - dependency-name: 'expo-*'
       - dependency-name: '@expo/vector-icons'
+      - dependency-name: eslint-config-expo
       - dependency-name: babel-preset-expo
       - dependency-name: jest-expo
       - dependency-name: react
