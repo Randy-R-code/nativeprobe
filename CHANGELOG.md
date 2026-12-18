@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-18
+
 ### Added
 
 - Weekly Dependabot version updates for Bun dependencies and GitHub Actions,
@@ -21,6 +23,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `tailwind-merge` 3.7.3, `@testing-library/react-native` 14.1.1,
   `eslint-config-prettier` 10.2.0, `prettier` 3.10.2 and the CI
   `actions/checkout` action (v5 to v7).
+- Upgraded to Expo SDK 58 (React Native 0.88, React 19.3, Jest 30) and
+  refreshed every SDK-pinned module accordingly.
+- Pinned patched versions of transitive build and test tooling dependencies
+  (`semver`, `cross-spawn`, `shell-quote`, `node-forge`, `ws`, `terser` and
+  others) through `overrides`, clearing most `bun audit` findings.
 
 ## [0.2.1] - 2026-10-21
 

@@ -20,6 +20,7 @@ updates:
       - dependency-name: eslint-config-expo
       - dependency-name: babel-preset-expo
       - dependency-name: jest-expo
+      - dependency-name: '@react-native/jest-preset'
       - dependency-name: react
       - dependency-name: react-test-renderer
       - dependency-name: react-native
