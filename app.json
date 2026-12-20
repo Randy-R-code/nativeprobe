@@ -2,7 +2,7 @@
   "expo": {
     "name": "NativeProbe",
     "slug": "nativeprobe",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "scheme": "nativeprobe",

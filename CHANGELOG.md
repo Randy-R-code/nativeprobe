@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-20
+
+### Fixed
+
+- A light grey flash could show between two root screens at launch, mainly
+  visible in dark mode: the root navigator now uses the theme background.
+
+### Security
+
+- Pinned `glob` 14 and `test-exclude` 7 through `overrides`, clearing three of
+  the five remaining `bun audit` findings (build and test tooling only).
+
 ## [0.3.0] - 2026-12-18
 
 ### Added
@@ -113,6 +125,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Landscape content not reserving left/right safe area, letting Android's
   on-screen navigation buttons draw over the app instead of beside it.
 
+[0.3.1]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.3.1
+[0.3.0]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.3.0
+[0.2.1]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.2.1
 [0.2.0]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.2.0
 [0.1.2]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.1.2
 [0.1.1]: https://github.com/Randy-R-code/nativeprobe/releases/tag/v0.1.1

@@ -16,6 +16,8 @@ function RootStack() {
     <Stack
       screenOptions={{
         headerShown: false,
+        // Without it the navigator shows its light default between two screens.
+        contentStyle: { backgroundColor: colors.background },
         headerStyle: { backgroundColor: colors.background },
         headerTintColor: colors.foreground,
         headerTitleStyle: { color: colors.foreground },
