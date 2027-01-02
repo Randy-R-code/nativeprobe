@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Bumped `@testing-library/react-native` to 14.2.0 (test tooling only).
+
 ## [0.3.1] - 2026-12-20
 
 ### Fixed

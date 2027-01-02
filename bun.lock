@@ -35,7 +35,7 @@
       },
       "devDependencies": {
         "@react-native/jest-preset": "0.88.2",
-        "@testing-library/react-native": "^14.1.1",
+        "@testing-library/react-native": "^14.2.0",
         "@types/jest": "30.0.0",
         "@types/react": "~19.3.0",
         "babel-preset-expo": "~58.0.0",
@@ -2891,7 +2891,7 @@
     ],
 
     "@testing-library/react-native": [
-      "@testing-library/react-native@14.1.1",
+      "@testing-library/react-native@14.2.0",
       "",
       {
         "dependencies": {
@@ -2908,7 +2908,7 @@
         },
         "optionalPeers": ["jest"],
       },
-      "sha512-93qSPzqiZhSttjmLNYo8kl/2eSNGvue+/l9ovox981DzdvRbu9FhnikZb2mcwHFlzGaD2VDjTgpjsLWcZAYS+A==",
+      "sha512-JXADac9gRBkqQtQzjPhLHgNf/v87gQTK+ehvYkJ6HskGRy6/HRjwm4cml4uxINXOzy68SXeZ46ffcddTRp+RIg==",
     ],
 
     "@types/babel__core": [
